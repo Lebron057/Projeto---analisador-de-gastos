@@ -1,0 +1,14 @@
+=== RELATÓRIO DE GASTOS PESSOAIS ===
+
+💰 TOTAL GASTO POR CATEGORIA:
+- Alimentacao: R$ 2691.40
+- Transporte: R$ 766.00
+- Lazer: R$ 1080.00
+- Educacao: R$ 950.00
+- Moradia: R$ 9000.00
+- Saude: R$ 350.40
+- Vestuario: R$ 680.00
+- Contas: R$ 1470.30
+
+📈 MÊS COM MAIOR VOLUME DE DESPESAS:
+- 03/2026 (R$ 1640.90)
